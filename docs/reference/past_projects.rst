@@ -8,7 +8,7 @@ Fall 2026
 
 Each team built a website for its project, with videos, methods, and code.
 
-* `Pupster <https://adoshi25.github.io/pupster/>`_: a budget flying robot dog that walks, hovers, and flies.
+* `Pupster (flying Pupper) <https://adoshi25.github.io/pupster/>`_: a budget flying robot dog that walks, hovers, and flies.
 * `Pupper on a Skateboard <https://lai-ethan.github.io/pupper-skateboard/>`_: Pupper walks up to a skateboard, mounts it, and rides and steers it with policies trained in simulation.
 * `Pupper Fetch <https://pupper-fetch.github.io/>`_: Pupper with a robot arm on its back that picks up a ball, throws it, and plays fetch.
 * `Pupper FC <https://shrish.io/pupperfc/>`_: two Puppers play soccer against each other, tracked by an overhead camera.

@@ -127,10 +127,49 @@ CS 123: A Hands-On Introduction to Building AI-Enabled Robots
    </script>
 
 
-.. admonition:: See what students build
-   :class: tip
+.. raw:: html
 
-   Fall 2026 teams made Pupper fly, ride a skateboard, play fetch, play soccer, and more. Browse the :doc:`final projects from this quarter and past offerings <../reference/past_projects>`.
+   <style>
+     .fp-wrap { max-width: 900px; margin: 1.5rem auto 2rem; }
+     a.fp-banner { position: relative; display: block; border-radius: 10px; overflow: hidden;
+       box-shadow: 0 4px 14px rgba(0,0,0,0.18); text-decoration: none; }
+     a.fp-banner img { display: block; width: 100%; height: auto; transition: transform 0.35s ease; }
+     a.fp-banner:hover img, a.fp-banner:focus img { transform: scale(1.03); }
+     .fp-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center;
+       justify-content: flex-start; gap: 1.5rem; padding: 2.2rem 1.1rem 0.9rem;
+       background: linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0)); }
+     .fp-title { color: #fff; font-size: 1.35rem; font-weight: 700; line-height: 1.2; }
+     .fp-title small { display: block; font-size: 0.8rem; font-weight: 400; opacity: 0.9; }
+     .fp-btn { flex: none; background: #8C1515; color: #fff; font-weight: 700; padding: 0.55rem 1rem;
+       border-radius: 999px; white-space: nowrap; transition: background 0.2s ease; }
+     a.fp-banner:hover .fp-btn, a.fp-banner:focus .fp-btn { background: #B1040E; }
+     .fp-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: center; margin-top: 0.8rem; }
+     .fp-chips a { border: 1px solid #8C1515; color: #8C1515; border-radius: 999px; padding: 0.25rem 0.75rem;
+       font-size: 0.9rem; text-decoration: none; transition: background 0.2s ease, color 0.2s ease; }
+     .fp-chips a:hover, .fp-chips a:focus { background: #8C1515; color: #fff; }
+     @media (max-width: 600px) { .fp-title { font-size: 1.05rem; } .fp-btn { font-size: 0.85rem; padding: 0.45rem 0.8rem; } }
+   </style>
+
+   <div class="fp-wrap">
+     <a class="fp-banner" href="reference/past_projects.html" aria-label="See the Fall 2026 final projects">
+       <img src="_static/final_projects_fall26.jpg" alt="Fall 2026 final projects: Pupper flying, riding a skateboard, playing fetch with an arm, following hand signals, and playing soccer">
+       <div class="fp-bar">
+         <span class="fp-title">Fall 2026 Final Projects<small>Flying, skateboarding, fetch, soccer, and more</small></span>
+         <span class="fp-btn">See all 9 projects &rarr;</span>
+       </div>
+     </a>
+     <div class="fp-chips">
+       <a href="https://adoshi25.github.io/pupster/">Pupster (flying Pupper)</a>
+       <a href="https://lai-ethan.github.io/pupper-skateboard/">Pupper on a Skateboard</a>
+       <a href="https://pupper-fetch.github.io/">Pupper Fetch</a>
+       <a href="https://shrish.io/pupperfc/">Pupper FC</a>
+       <a href="https://edhan-1.github.io/cs123_final_project/">Pupper School</a>
+       <a href="https://elnukk.github.io/pupperttt/">Pupper Tic-Tac-Toe</a>
+       <a href="https://yuqinvictoriama.github.io/sar-pupper/">Help Me, Pupper!</a>
+       <a href="https://hideandseekpupper-cs123.vercel.app/">Hide and Seek Pupper</a>
+       <a href="https://deveshaggarwal.com/pupper">Service Pupper "Leland"</a>
+     </div>
+   </div>
 
 **2026-2027 Fall Teaching Team:**
 
