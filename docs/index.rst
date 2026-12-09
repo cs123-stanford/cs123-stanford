@@ -127,6 +127,11 @@ CS 123: A Hands-On Introduction to Building AI-Enabled Robots
    </script>
 
 
+.. admonition:: See what students build
+   :class: tip
+
+   Fall 2026 teams made Pupper fly, ride a skateboard, play fetch, play soccer, and more. Browse the :doc:`final projects from this quarter and past offerings <../reference/past_projects>`.
+
 **2026-2027 Fall Teaching Team:**
 
 * Instructors: `Jie Tan <https://www.jie-tan.net/>`_ (Google DeepMind), `Stuart Bowers <https://handsonrobotics.org/>`_ (Google DeepMind, Hands-On Robotics)
@@ -223,7 +228,7 @@ Schedule
 
 **References:** :doc:`../reference/references`
 
-**Past Course Projects:** :doc:`../reference/past_projects`
+**Final Projects (Fall 2026 and past offerings):** :doc:`../reference/past_projects`
 
 **Fall 2025 quarter website:** :doc:`../reference/fall_2025`
 
